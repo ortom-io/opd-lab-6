@@ -1,5 +1,9 @@
 # Changelog — OPD Lab 6 (Godot 4.8 Platformer 2D)
 
+## [0.3.1] — Исправление коллизии движущихся платформ (по итогам теста релиза v1.0-1)
+- **Сеньор (`ortom-io`, ветка `fix/platform-collision`, Closes #3)**:
+  - Восстановлена позиция `CollisionShape2D` в `level/platforms/platform.tscn` (`Vector2(0, -7.5)` вместо ошибочного смещения `Vector2(640, 155)`), обнаруженного Девопсом при автономном тестировании `v1.0-1`.
+
 ## [0.3.0] — Настройка CI/CD и автоматической публикации релизов (Девопс)
 - **Девопс (`MaxAj3100ITMO`, ветка `feat/ci-cd-pipeline`)**:
   - Добавлен файл `export_presets.cfg` с пресетами экспорта для Windows Desktop (`builds/Platformer2D.exe`) и Linux (`builds/Platformer2D.x86_64`) с относительными путями.
