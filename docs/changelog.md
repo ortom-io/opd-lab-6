@@ -1,5 +1,11 @@
 # Changelog — OPD Lab 6 (Godot 4.8 Platformer 2D)
 
+## [0.3.0] — Настройка CI/CD и автоматической публикации релизов (Девопс)
+- **Девопс (`MaxAj3100ITMO`, ветка `feat/ci-cd-pipeline`)**:
+  - Добавлен файл `export_presets.cfg` с пресетами экспорта для Windows Desktop (`builds/Platformer2D.exe`) и Linux (`builds/Platformer2D.x86_64`) с относительными путями.
+  - Настроен секрет репозитория `GH_TOKEN` (PAT с правом `contents: write`).
+  - Добавлен пайплайн `.github/workflows/godot-ci.yml` для автоматической сборки проекта в Godot 4.8 и публикации архивов в GitHub Releases при каждом `push` в `main`.
+
 ## [0.2.0] — Параллельная доработка уровня (Сеньор + Джуниор)
 - **Сеньор (`ortom-io`, ветка `feat/senior-visuals-and-decor`)**:
   - Добавлено атмосферное тёплое освещение уровня (`SeniorVisuals/AtmosphereLighting`, `CanvasModulate`).
